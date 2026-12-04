@@ -14,7 +14,7 @@ end
 
 group :production do
   gem "mysql2", "~> 0.5"
-  gem "aws-sdk-s3", "~> 1.0", require: false
+  gem "aws-sdk-s3", "~> 1.246", require: false
 end
 
 group :test do
