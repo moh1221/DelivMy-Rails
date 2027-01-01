@@ -9,7 +9,7 @@ gem "bcrypt", "~> 3.1"
 gem "rack-attack", "~> 6.8"
 
 group :development, :test do
-  gem "sqlite3", "~> 2.0"
+  gem "sqlite3", "~> 2.12"
 end
 
 group :production do
